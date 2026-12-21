@@ -13,37 +13,36 @@
     <NoWin32Manifest>true</NoWin32Manifest>
     <Deterministic>true</Deterministic>
   </PropertyGroup>
-
   <PropertyGroup>
     <UseWindowsForms>true</UseWindowsForms>
   </PropertyGroup>
-
   <ItemGroup>
     <ProjectReference Include="..\ChessBoard\ChessBoard.csproj" />
     <ProjectReference Include="..\ChessFonts\ChessFonts.csproj" />
   </ItemGroup>
-
   <ItemGroup>
     <PackageReference Include="System.Configuration.ConfigurationManager" Version="9.0.6" />
-    <PackageReference Include="YamlDotNet" Version="16.0.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
-
   <ItemGroup>
     <None Include="App.config" />
     <None Include="packages.config" />
     <None Include="icon.ico" />
   </ItemGroup>
-
   <ItemGroup>
     <None Update="App.config">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
   </ItemGroup>
-
   <ItemGroup>
     <None Include="fens\**\*" CopyToOutputDirectory="PreserveNewest" />
     <None Include="fonts\**\*" CopyToOutputDirectory="PreserveNewest" />
     <None Include="images\**\*" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
-
+  <ItemGroup>
+    <Reference Include="YamlDotNet, Version=18.0.0.0, Culture=neutral, PublicKeyToken=ec19458f3c15af5e">
+      <HintPath>..\packages\YamlDotNet.18.1.2\lib\net47\YamlDotNet.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
 </Project>
